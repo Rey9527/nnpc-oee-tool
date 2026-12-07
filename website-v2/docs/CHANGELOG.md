@@ -1,4 +1,7 @@
 # Change record
+## Google Search Console verification
+- Serve the Google ownership verification file at the public site root.
+
 ## Homepage — engineering project needs
 - Added six localized scenario links before the existing engineering examples and an assessment link beside the homepage contact options.
 - Scenario URLs retain the selected ID. Opening specific scenarios and the assessment form are follow-up work.
