@@ -1,5 +1,6 @@
 ---
 import Logo from './Logo.astro';
+import { analyticsCopy } from '../content/analytics-copy';
 import type { Locale } from '../content/home';
 import { contact, homeCopy, navigationIds } from '../content/home-copy';
 import { localizedPath, navigationHref, type PagePath } from '../content/routes';
@@ -31,5 +32,25 @@ const legacyLinks = {
       <a href={contact.lineUrl}>LINE {contact.lineId}</a>
     </div>
   </div>
-  <div class="container footer-bottom">© {new Date().getFullYear()} NNPC Consulting</div>
+  <div class="container footer-bottom">
+    <span>© {new Date().getFullYear()} NNPC Consulting</span>
+    {process.env.NNPC_PUBLIC_RELEASE === '1' && (
+      <button type="button" class="analytics-settings" data-analytics-settings hidden>{analyticsCopy[locale].settings}</button>
+    )}
+  </div>
 </footer>
+
+<style>
+  .analytics-settings {
+    min-height: 44px;
+    padding: 4px 0;
+    border: 0;
+    background: transparent;
+    color: #e0e5e7;
+    font: inherit;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    cursor: pointer;
+  }
+  .analytics-settings:focus-visible { outline: 3px solid var(--yellow); outline-offset: 4px; }
+</style>

@@ -1,0 +1,63 @@
+---
+import { analyticsCopy } from '../content/analytics-copy';
+import type { Locale } from '../content/home';
+
+interface Props { locale: Locale; canonical: URL; section: string }
+const { locale, canonical, section } = Astro.props;
+const copy = analyticsCopy[locale];
+---
+<aside
+  id="analytics-consent"
+  class="analytics-consent"
+  aria-labelledby="analytics-consent-title"
+  data-page-url={canonical.href}
+  data-locale={locale}
+  data-section={section}
+  hidden
+>
+  <h2 id="analytics-consent-title" tabindex="-1">{copy.title}</h2>
+  <p>{copy.text} <a href="/privacy-policy.html">{copy.privacy}</a></p>
+  <div class="analytics-choices">
+    <button type="button" data-analytics-choice="accepted">{copy.allow}</button>
+    <button type="button" data-analytics-choice="declined">{copy.decline}</button>
+  </div>
+</aside>
+
+<script>
+  import '../scripts/website-analytics';
+</script>
+
+<style>
+  .analytics-consent {
+    position: fixed;
+    z-index: 25;
+    inset-inline-end: max(12px, calc((100% - 1320px) / 2));
+    inset-block-end: calc(12px + env(safe-area-inset-bottom, 0px));
+    width: min(400px, calc(100% - 24px));
+    max-height: 70vh;
+    overflow: auto;
+    padding: 16px;
+    border: 1px solid var(--line);
+    border-block-start: 3px solid var(--yellow);
+    background: #fff;
+    box-shadow: 0 3px 18px #1112;
+  }
+  .analytics-consent h2 { font-size: 17px; letter-spacing: normal; }
+  .analytics-consent p { margin: 8px 0 12px; color: var(--muted); font-size: 13px; }
+  .analytics-consent a { text-decoration: underline; text-underline-offset: 3px; }
+  .analytics-choices { display: flex; flex-wrap: wrap; gap: 8px; }
+  .analytics-choices button {
+    padding: 8px 12px;
+    min-height: 44px;
+    border: 1px solid var(--ink);
+    border-radius: 2px;
+    background: #fff;
+    color: var(--ink);
+    font: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .analytics-choices button:hover { background: var(--paper); }
+  .analytics-choices button:focus-visible { outline: 3px solid #b78000; outline-offset: 3px; }
+</style>
