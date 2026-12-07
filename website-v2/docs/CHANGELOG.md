@@ -1,4 +1,7 @@
 # Change record
+
+## Website analytics
+- Added opt-in Google Analytics measurement for public Astro pages, engineering scenario links and contact actions. Added trilingual consent settings in the site footer.
 ## Google Search Console verification
 - Serve the Google ownership verification file at the public site root.
 

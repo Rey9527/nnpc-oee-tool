@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import '../styles/home.css';
+import WebsiteAnalytics from '../components/WebsiteAnalytics.astro';
 import { locales, localeMeta, type Locale } from '../content/home';
 import { localizedPath, type PagePath } from '../content/routes';
 
@@ -35,5 +36,8 @@ const indexable = process.env.NNPC_PUBLIC_RELEASE === '1' && site.origin === 'ht
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={new URL('/images/home/home-hero-desktop.png', site)} />
   </head>
-  <body><slot /></body>
+  <body>
+    <slot />
+    {indexable && <WebsiteAnalytics locale={locale} canonical={canonical} section={page.split('/')[0] || 'home'} />}
+  </body>
 </html>
