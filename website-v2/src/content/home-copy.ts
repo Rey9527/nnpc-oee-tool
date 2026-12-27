@@ -65,7 +65,7 @@ export const homeCopy = {
     capabilities: [
       ['Project coordination', 'Agree the scope, schedule and responsibilities before work starts.'],
       ['Systems integration', 'Plan how equipment and software will connect with existing systems.'],
-      ['Local installation partners', 'Coordinate site work with Thailand-based partners.'],
+      ['Local coordination in three languages', 'Discuss your project in Mandarin, English or Thai. We coordinate scope and site work with local installation partners in Thailand.'],
       ['After-sales support', 'Agree maintenance and troubleshooting arrangements for each project.'],
     ],
     engineering: {
@@ -171,7 +171,7 @@ export const homeCopy = {
     capabilities: [
       ['工程協調', '開工前確認範圍、工期與各方分工。'],
       ['系統整合', '規劃新設備、軟體與既有系統如何串接。'],
-      ['泰國在地施工夥伴', '與在地合作夥伴協調現場施作。'],
+      ['泰國在地協作與三語溝通', '可用中文、英文或泰文討論工程需求，並協助業主與泰國在地施工夥伴確認工作範圍及現場安排。'],
       ['售後支援', '依個案約定維護與故障排查方式。'],
     ],
     engineering: {
@@ -277,7 +277,7 @@ export const homeCopy = {
     capabilities: [
       ['ประสานงานโครงการ', 'ตกลงขอบเขต ระยะเวลา และผู้รับผิดชอบก่อนเริ่มงาน'],
       ['เชื่อมต่อระบบ', 'วางแผนการเชื่อมอุปกรณ์และซอฟต์แวร์กับระบบเดิม'],
-      ['พันธมิตรติดตั้งในไทย', 'ประสานการทำงานหน้างานกับพันธมิตรท้องถิ่น'],
+      ['ประสานงานในไทยได้สามภาษา', 'พูดคุยเรื่องโครงการได้ทั้งภาษาจีนกลาง ภาษาอังกฤษ และภาษาไทย เราช่วยตกลงขอบเขตงานและประสานหน้างานกับผู้ติดตั้งในไทย'],
       ['บริการหลังการขาย', 'ตกลงการบำรุงรักษาและการแก้ปัญหาเป็นรายโครงการ'],
     ],
     engineering: {

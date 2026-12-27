@@ -21,7 +21,7 @@ export const overviewCopy = {
     sections: [
       {
         id: 'partners', title: 'How we work with you', layout: 'cards',
-        text: 'NNPC coordinates the agreed scope with qualified local installation partners, equipment suppliers and system integrators. We document who supplies, installs, configures and signs off each part before work starts.',
+        text: 'NNPC coordinates the agreed scope with qualified local installation partners, equipment suppliers and system integrators. We document who supplies, installs, configures and signs off each part before work starts. We can discuss these details in Mandarin, English or Thai and coordinate the agreed requirements, responsibilities and acceptance checks with our local partners.',
         items: [
           ['Factory owners & facility teams', 'Agree priorities, site access and work windows with your facility team. Coordinate installation and review test results together at acceptance.'],
           ['General contractors', 'Take on the agreed ELV subcontract scope. Coordinate cable routes, work sequencing and handoffs with the main contractor and other trades.'],
@@ -71,7 +71,7 @@ export const overviewCopy = {
     sections: [
       {
         id: 'partners', title: '三種合作模式', layout: 'cards',
-        text: 'NNPC 依約定範圍協調泰國當地具備相應能力的安裝夥伴、設備供應商與系統整合商。開工前確認各項設備由誰供應、安裝、設定與驗收。',
+        text: 'NNPC 依約定範圍協調泰國當地具備相應能力的安裝夥伴、設備供應商與系統整合商。開工前確認各項設備由誰供應、安裝、設定與驗收。我們可用中文、英文或泰文與業主討論，並協助在地夥伴確認工程需求、施工分工及驗收事項。',
         items: [
           ['工廠業主與廠務團隊', '與廠務確認優先區域、進場限制及施工時段，協調安裝並共同查核驗收結果。'],
           ['總承包商', '承接約定的弱電分包範圍，與總包及其他工種確認線路路徑、施工順序和交接界面。'],
@@ -121,7 +121,7 @@ export const overviewCopy = {
     sections: [
       {
         id: 'partners', title: 'รูปแบบการทำงานร่วมกัน', layout: 'cards',
-        text: 'NNPC ประสานผู้รับเหมาท้องถิ่นที่มีความชำนาญ ผู้จัดหาอุปกรณ์ และผู้รวมระบบตามขอบเขตที่ตกลงกัน ก่อนเริ่มงานจะระบุว่าใครจัดหา ติดตั้ง ตั้งค่า และตรวจรับงานแต่ละส่วน',
+        text: 'NNPC ประสานผู้รับเหมาท้องถิ่นที่มีความชำนาญ ผู้จัดหาอุปกรณ์ และผู้รวมระบบตามขอบเขตที่ตกลงกัน ก่อนเริ่มงานจะระบุว่าใครจัดหา ติดตั้ง ตั้งค่า และตรวจรับงานแต่ละส่วน ลูกค้าสามารถพูดคุยกับเราเป็นภาษาจีนกลาง ภาษาอังกฤษ หรือภาษาไทย เราช่วยประสานรายละเอียดเรื่องข้อกำหนด หน้าที่ของแต่ละฝ่าย และเกณฑ์ตรวจรับกับทีมงานในพื้นที่',
         items: [
           ['เจ้าของโรงงานและทีมดูแลอาคาร', 'ตกลงพื้นที่สำคัญ เงื่อนไขเข้าพื้นที่ และช่วงเวลาทำงานกับทีมหน้างาน จากนั้นประสานการติดตั้งและตรวจผลทดสอบร่วมกัน'],
           ['ผู้รับเหมาหลัก', 'รับงานระบบ ELV ตามขอบเขตงานรับเหมาช่วง และประสานแนวเดินสาย ลำดับงาน และจุดส่งต่องานกับผู้รับเหมาหลักและงานระบบอื่น'],

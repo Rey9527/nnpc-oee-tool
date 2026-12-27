@@ -10,6 +10,7 @@ import { pilotCopy } from '../../content/solution-pilots';
 import { detailLabels } from '../../content/solution-detail';
 import type { EngineeringSection } from '../../content/engineering/types';
 import { locales, type Locale } from '../../content/home';
+import { homeClosingCopy } from '../../content/home-closing';
 import { homeCopy, solutionNames } from '../../content/home-copy';
 import { engineeringPath, localizedPath, mainPages, solutionPath, type MainPage } from '../../content/routes';
 
@@ -47,7 +48,10 @@ const menu = section === 'work' ? [{ id: 'scenarios', title: copy.work[0] }, ...
   page={`${section}/`}
   intro={intro}
   sections={menu}
-  contactCopy={{ title: copy.contactActions, text: home.contact.text }}
+  contactCopy={{
+    title: copy.contactActions,
+    text: section === 'contact' ? `${home.contact.text} ${homeClosingCopy[locale].contact.languages}` : home.contact.text,
+  }}
   consultationLabel={section === 'solutions' ? detailLabels[locale].consult : undefined}
   diagram={section === 'solutions' ? { ...diagrams.pilot, note: diagrams.note } : undefined}
 >
