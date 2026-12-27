@@ -76,7 +76,7 @@ const scenes = [
 <section id="contact" class="closing-section container enquiry" aria-label={copy.contact.title}>
   <SectionHeading eyebrow={labels.contact.eyebrow} title={copy.contact.title} text={copy.contact.text} />
   <div class="enquiry-actions">
-    <p>{copy.contact.prompt}</p>
+    <p>{copy.contact.prompt} {copy.contact.languages}</p>
     <div class="enquiry-links">
       <Button href={`mailto:${contact.email}`}>{labels.contact.email} · {contact.email}</Button>
       <Button href={contact.lineUrl} secondary>{`${labels.contact.line} ${contact.lineId}`}</Button>

@@ -1,4 +1,7 @@
 # Change record
+
+## Trilingual engineering coordination
+- Highlighted Mandarin, English and Thai project communication in the homepage and engineering overview, with a language note by the contact buttons.
 ## Google Search Console verification
 - Serve the Google ownership verification file at the public site root.
 
